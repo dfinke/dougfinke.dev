@@ -335,6 +335,7 @@ $TopicLine
 ## Important URLs
 
 - Site: $SiteUrl
+- AI Muckers: $($SiteUrl)ai-muckers/ — An experiment in live AI problem-solving, founded by Doug Finke.
 - Project catalog: $($SiteUrl)projects.json
 - Sitemap: $($SiteUrl)sitemap.xml
 - Doug Finke on GitHub: $($Catalog.person.links.github)
@@ -355,7 +356,8 @@ Use /projects.json for structured project metadata. Use this file for concise po
 $SitemapUrls = @(
     $SiteUrl,
     "$($SiteUrl)llms.txt",
-    "$($SiteUrl)projects.json"
+    "$($SiteUrl)projects.json",
+    "$($SiteUrl)ai-muckers/"
 )
 
 $UrlEntries = foreach ($Url in $SitemapUrls) {
