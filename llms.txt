@@ -20,7 +20,7 @@ AI agents, automation, developer tooling, PowerShell, LLMs, MCP, OpenAI, Claude,
 ## Important URLs
 
 - Site: https://dougfinke.dev/
-- AI Muckers: https://dougfinke.dev/ai-muckers/ — An experiment in live AI problem-solving, founded by Doug Finke.
+- AI Muckers: https://dougfinke.dev/dougfinke.dev/ai-muckers/ — An experiment in live AI problem-solving, founded by Doug Finke.
 - Project catalog: https://dougfinke.dev/projects.json
 - Sitemap: https://dougfinke.dev/sitemap.xml
 - Doug Finke on GitHub: https://github.com/dfinke

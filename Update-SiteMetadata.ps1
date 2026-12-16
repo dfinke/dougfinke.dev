@@ -335,7 +335,7 @@ $TopicLine
 ## Important URLs
 
 - Site: $SiteUrl
-- AI Muckers: $($SiteUrl)ai-muckers/ — An experiment in live AI problem-solving, founded by Doug Finke.
+- AI Muckers: https://dougfinke.dev/dougfinke.dev/ai-muckers/ — An experiment in live AI problem-solving, founded by Doug Finke.
 - Project catalog: $($SiteUrl)projects.json
 - Sitemap: $($SiteUrl)sitemap.xml
 - Doug Finke on GitHub: $($Catalog.person.links.github)
@@ -357,7 +357,7 @@ $SitemapUrls = @(
     $SiteUrl,
     "$($SiteUrl)llms.txt",
     "$($SiteUrl)projects.json",
-    "$($SiteUrl)ai-muckers/"
+    "https://dougfinke.dev/dougfinke.dev/ai-muckers/"
 )
 
 $UrlEntries = foreach ($Url in $SitemapUrls) {
