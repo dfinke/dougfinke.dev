@@ -66,7 +66,7 @@ window.TOOLS = [
     "category": "AI provider abstraction",
     "status": "live",
     "repo": "dfinke/psaisuite",
-    "stars": 109,
+    "stars": 110,
     "forks": 16,
     "language": "PowerShell",
     "updated": "2026-12-12",
