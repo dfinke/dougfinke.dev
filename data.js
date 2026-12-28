@@ -8,7 +8,7 @@ window.TOOLS = [
     "stars": 2750,
     "forks": 414,
     "language": "PowerShell",
-    "updated": "2026-08-22",
+    "updated": "2026-12-28",
     "oneLiner": "Import and export Excel spreadsheets from PowerShell without requiring Excel.",
     "description": "ImportExcel automates spreadsheet creation, reading, reporting, tables, charts, and pivot tables from PowerShell across Windows, Linux, and macOS.",
     "image": "https://github.com/dfinke/ImportExcel/raw/refs/heads/master/images/SalesDataChart.png",
