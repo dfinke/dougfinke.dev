@@ -6,7 +6,7 @@ window.TOOLS = [
     "status": "live",
     "repo": "dfinke/ImportExcel",
     "stars": 2750,
-    "forks": 414,
+    "forks": 415,
     "language": "PowerShell",
     "updated": "2026-12-28",
     "oneLiner": "Import and export Excel spreadsheets from PowerShell without requiring Excel.",
