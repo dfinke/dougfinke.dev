@@ -67,7 +67,7 @@ window.TOOLS = [
     "status": "live",
     "repo": "dfinke/psaisuite",
     "stars": 109,
-    "forks": 16,
+    "forks": 17,
     "language": "PowerShell",
     "updated": "2026-12-12",
     "oneLiner": "A provider-agnostic PowerShell interface for 15+ GenAI providers.",
